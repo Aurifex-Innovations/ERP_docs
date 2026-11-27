@@ -1294,5 +1294,6 @@ Easy language: “this should fail or behave badly — confirm the actual result
 3. **Screen said yes, next screen cannot see it** (advance, party name, unallocated card, mode filter) → log as display/integration gap, not “receipt failed.”
 
 Payments is the money hub: **if the voucher number exists and ledgers balance, the money moved.** Invoice/bill status is a second check. Void is a **third**, weaker check — do not use Void as the way to correct a live mistake until reversal exists.
-)U p d a t e s   c o m p l e t e  
+---
+ 
  
